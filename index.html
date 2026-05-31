@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mister 277 | Hot Dogs, Lanches e Porções</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("capa.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:70px;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#ffb703;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#ffb703;
+color:black;
+font-weight:700;
+text-decoration:none;
+border-radius:12px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+nav{
+background:#000;
+padding:20px;
+display:flex;
+justify-content:center;
+gap:30px;
+position:sticky;
+top:0;
+z-index:999;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+nav a:hover{
+color:#ffb703;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:80px 20px;
+}
+
+.title{
+text-align:center;
+font-size:50px;
+margin-bottom:50px;
+}
+
+.title span{
+color:#ffb703;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1b1b1b;
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card .icon{
+font-size:55px;
+}
+
+.card h3{
+margin:15px 0;
+color:#ffb703;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.about p{
+line-height:1.9;
+font-size:18px;
+color:#ddd;
+}
+
+.contact{
+background:#1b1b1b;
+padding:40px;
+border-radius:20px;
+text-align:center;
+}
+
+.contact p{
+margin:15px 0;
+font-size:18px;
+}
+
+footer{
+background:black;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+width:70px;
+height:70px;
+background:#25d366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:35px;
+text-decoration:none;
+color:white;
+}
+
+@media(max-width:800px){
+
+.hero h1{
+font-size:45px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="hero">
+
+<img src="logo.png" width="180" style="margin-bottom:20px;">
+
+<h1>Mister <span>277</span></h1>
+
+<p>
+🌭 Hot Dogs • 🍔 Lanches • 🍟 Porções<br><br>
+
+O sabor que conquista Timbó.
+Venha experimentar nossos lanches e porções especiais.
+</p>
+
+<a href="https://wa.me/5547999999999" class="btn">
+Fazer Pedido
+</a>
+
+</div>
+
+</header>
+
+<nav>
+
+<a href="#cardapio">Cardápio</a>
+<a href="#sobre">Sobre</a>
+<a href="#galeria">Galeria</a>
+<a href="#contato">Contato</a>
+
+</nav>
+
+<section class="container" id="cardapio">
+
+<h2 class="title">
+Nosso <span>Cardápio</span>
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="icon">🌭</div>
+<h3>Hot Dogs</h3>
+<p>Hot dogs preparados com muito sabor e qualidade.</p>
+</div>
+
+<div class="card">
+<div class="icon">🍔</div>
+<h3>Lanches</h3>
+<p>Lanches especiais feitos na hora.</p>
+</div>
+
+<div class="card">
+<div class="icon">🍟</div>
+<h3>Porções</h3>
+<p>Porções deliciosas para compartilhar.</p>
+</div>
+
+<div class="card">
+<div class="icon">🛵</div>
+<h3>Delivery</h3>
+<p>Peça pelo WhatsApp e receba em casa.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="container about" id="sobre">
+
+<img src="loja.jpg">
+
+<div>
+
+<h2 class="title">
+Sobre <span>Nós</span>
+</h2>
+
+<p>
+O Mister 277 é referência em sabor e atendimento em Timbó.
+Trabalhamos com ingredientes selecionados para oferecer
+hot dogs, lanches e porções de alta qualidade.
+</p>
+
+<p>
+Ambiente agradável, atendimento rápido e opções para toda a família.
+</p>
+
+</div>
+
+</section>
+
+<section class="container" id="galeria">
+
+<h2 class="title">
+Nossa <span>Galeria</span>
+</h2>
+
+<div class="gallery">
+
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+<img src="foto4.jpg">
+
+</div>
+
+</section>
+
+<section class="container" id="contato">
+
+<div class="contact">
+
+<h2 class="title">
+Contato
+</h2>
+
+<p>📍 Timbó - SC</p>
+
+<p>🕒 Segunda à Quinta: 17h às 23h</p>
+
+<p>🌭 Hot Dogs • 🍔 Lanches • 🍟 Porções</p>
+
+<p>🛵 Consumo no local e Delivery</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Mister 277 - Todos os direitos reservados.
+</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5547999999999">
+💬
+</a>
+
+</body>
+</html>
+
+
